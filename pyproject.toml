@@ -8,10 +8,10 @@ authors = [
 ]
 requires-python = ">=3.15"
 dependencies = [
+    "groq>=1.7.0",
     "httpx>=0.29.0",
-    "langchain-groq>=1.2.1",
-    "mcp-use>=1.7.1",
     "mcp[cli]>=1.9.4,<2",
+    "python-dotenv>=1.2.4",
 ]
 
 [project.scripts]

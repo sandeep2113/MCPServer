@@ -1,15 +1,10 @@
 {
-    "mcpServers":{
-        "weather": {
-      "command": "uv",
+  "mcpServers": {
+    "weather": {
+      "command": "python",
       "args": [
-        "run",
-        "--with",
-        "mcp[cli]",
-        "mcp",
-        "run",
-        "E:\\mcpcourse\\mcpcrashcourse\\server\\weather.py"
+        "server/weather.py"
       ]
     }
-}
+  }
 }

@@ -111,3 +111,7 @@ async def get_current_conditions(lat: float, lon: float) -> str:
 def echo_resource(message: str) -> str:
     """Echo a message as a resource"""
     return f"Resource echo: {message}"
+
+
+if __name__ == "__main__":
+    mcp.run()
